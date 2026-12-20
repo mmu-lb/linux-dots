@@ -4,7 +4,7 @@ theme = "nord"
 
 [editor]
 line-number = "relative"
-cursorline = true
+# cursorline = true
 scrolloff = 8
 mouse = true
 bufferline = "multiple"

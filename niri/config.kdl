@@ -15,6 +15,7 @@ input {
     }
     trackpoint {
     }
+    disable-power-key-handling
 }
 
 cursor {
@@ -89,6 +90,7 @@ window-rule {
 
 window-rule {
     match app-id="zen"
+    match app-id="Emacs"
     default-column-width { proportion 1.0; }
 }
 
