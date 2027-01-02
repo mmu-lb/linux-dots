@@ -1,0 +1,7 @@
+# symlink from ~/.config/yazi/theme.toml
+# package needs to be installed
+# shell: ya pkg add AdithyanA2005/nord
+
+[flavor]
+dark = "nord"
+light = "nord"

@@ -15,4 +15,15 @@ render = true
 character = "╎"
 
 [keys.insert]
-# j = { k = "normal_mode" }  # type jk to leave insert mode
+j = { k = "normal_mode" }  # type jk to leave insert mode
+
+[keys.normal]
+C-y = [
+  ':sh rm -f /tmp/unique-ca1ea106',
+  ':insert-output yazi "%{buffer_name}" --chooser-file=/tmp/unique-ca1ea106',
+  ':sh printf "\x1b[?1049h\x1b[?2004h" > /dev/tty',
+  ':open %sh{cat /tmp/unique-ca1ea106}',
+  ':redraw',
+  ':set mouse false',
+  ':set mouse true',
+]
